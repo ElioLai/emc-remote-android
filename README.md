@@ -1,5 +1,10 @@
 # EMC Remote Android
 
+> [!IMPORTANT]
+> **Free for personal and internal business use.** You may charge for your own work, such as testing and reports. Without written permission, you may not sell the original or modified versions, charge for downloads or access, or bundle their features into paid products or services. Keep attribution, the project URL and the [full license](LICENSE) when sharing for free.
+>
+> **个人和企业内部均可免费使用。** 可以用它开展收费业务，例如检测并交付报告。未经书面授权，禁止出售原版或改版、收取下载或使用费，或将其功能打包进付费产品或服务。免费分享时请保留署名、项目链接和[完整许可](LICENSE)。
+
 EMC Remote Android is a minimal Android control panel for an EMC chamber LAN service. It controls RE and REHF mast polarization (H/V) and the shared turntable's fixed display positions (0°, 90°, 180°, 270°, and 360°).
 
 Android contains only the user interface and LAN API client. It does not contain instrument drivers, GPIB control, physical-angle conversion, or limit logic. `360°` is a fixed display position, not a command to rotate one full turn.
@@ -56,4 +61,4 @@ This repository contains the Android UI and API integration layer only. It has n
 
 ## License
 
-MIT License. See `LICENSE`.
+See the [Free Use and No Paid Distribution License](LICENSE). Third-party materials retain their own terms.
